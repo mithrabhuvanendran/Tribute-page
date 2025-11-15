@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main {
+  background-color: rgb(222, 227, 228);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  /* border: solid; */
+  display: grid;
+  place-items: center;
+  padding: 25px;
+  background-color: rgba(18, 60, 41, 0.752);
+}
+
+header .title {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  color: white;
+}
+
+header .title p:nth-of-type(1) {
+  font-size: clamp(2rem, 2rem + 2vw, 5rem);
+}
+
+header .title p:nth-of-type(2) {
+  font-size: clamp(1.25rem, 1.25rem + 1vw, 2rem);
+}
+
+.home {
+  display: grid;
+  place-items: center;
+  padding: 30px 0;
+}
+
+.home .home-details {
+  width: 90%;
+}
+
+.home .home-details figure {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  height: 70vh;
+  /* border: solid; */
+}
+
+.home .home-details figure .img-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 90%;
+  height: 100%;
+  color: rgb(98, 97, 97);
+}
+
+.home .home-details figure .img-container p {
+  font-size: clamp(10px, 10px + 1vw, 16px);
+}
+
+.home .home-details figure figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.home .home-details figure figcaption .home-description {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.home .home-details figure figcaption .home-description h2,
+.inventions .invention-details .invention .process h2 {
+  font-size: clamp(14px, 14px + 1vw, 1.5rem);
+}
+
+.home .home-details figure figcaption .home-description ul,
+.inventions .invention-details .invention .process ul {
+  padding-left: 30px;
+  font-size: clamp(12px, 12px + 1vw, 17px);
+}
+
+.home .home-details figure figcaption .quote {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: end;
+  padding: 15px 0;
+  font-size: clamp(14px, 14px + 1vw, 20px);
+  color: rgb(98, 97, 97);
+}
+
+.timeline,
+.inventions {
+  display: grid;
+  place-items: center;
+  padding: 30px 0;
+}
+
+.timeline .timeline-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 20vh;
+}
+
+.timeline .timeline-center p:nth-of-type(1) {
+  font-size: clamp(18px, 18px + 1vw, 25px);
+}
+
+.timeline .timeline-center p:nth-of-type(2) {
+  font-size: clamp(30px, 30px + 1vw, 40px);
+  font-weight: bold;
+}
+
+.inventions .invention-details {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inventions .invention-details h1 {
+  font-size: clamp(1.25rem, 1.25rem + 1vw, 2rem);
+}
+
+.inventions .invention-details .invention {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inventions .invention-details .invention .process {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer {
+  display: flex;
+  align-items: end;
+  justify-content: end;
+  width: 90%;
+  padding: 10px 0 30px 0;
+}
+
+footer a {
+  color: rgb(98, 97, 97);
+  font-size: clamp(14px, 14px + 1vw, 20px);
+  cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+  .home .home-details figure {
+    gap: 20px;
+  }
+
+  .home .home-details figure .img-container {
+    width: 100%;
+  }
+}
+
+@media (max-width: 992px) {
+  .home .home-details figure {
+    flex-direction: column;
+    height: fit-content;
+  }
+
+  .home .home-details {
+    width: 70%;
+  }
+
+  .inventions .invention-details {
+    width: 80%;
+  }
+}
+
+@media (max-width: 576px) {
+  .home .home-details {
+    width: 80%;
+  }
+
+  .timeline,
+  .inventions {
+    padding-top: 10px;
+  }
+}
